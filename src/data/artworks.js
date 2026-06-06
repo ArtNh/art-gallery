@@ -970,7 +970,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_01.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -981,7 +981,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_02.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -992,7 +992,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_03.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1003,7 +1003,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_04.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1014,7 +1014,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_05.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1025,7 +1025,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_06.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1036,7 +1036,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_07.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1047,7 +1047,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_08.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1058,7 +1058,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_09.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1069,7 +1069,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_10.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1080,7 +1080,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_11.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1091,7 +1091,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_12.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1102,7 +1102,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_13.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1113,7 +1113,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_14.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1124,7 +1124,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_15.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1135,7 +1135,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_16.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1146,7 +1146,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_17.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1157,7 +1157,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_18.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1168,7 +1168,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_19.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
@@ -1179,7 +1179,7 @@ export const artworks = [
     "image": "/assets/高中时期部分作品/高中作品_造型基础_20.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
-    "dimensions": "A3",
+    "dimensions": "4K",
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   }
 ];

@@ -341,12 +341,12 @@ finalFiles.forEach(filePath => {
     medium = '平面版式设计、数字合成 (Photoshop)';
     dimensions = '1920 x 1080 px';
     description = '大三版式设计课程作业。探讨网格系统与图文排版的黄金比例，涵盖时尚、艺术展、美妆拼贴等主题。';
-  } else if (filename.startsWith('高中作品_')) {
+  } else if (filename.startsWith('高中作品_') || parentFolder === '高中时期部分作品') {
     const match = title.match(/\d+/);
     const num = match ? match[0] : '';
     title = `高中画室造型基础 ${num}`;
     medium = '素描纸、铅笔 / 炭笔';
-    dimensions = 'A3';
+    dimensions = '4K';
     description = '高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。';
   } else if (filename === '设计基础_立体构成.jpg') {
     title = '立体构成 · 多层卡纸切割';
