@@ -194,6 +194,94 @@ export const artworks = [
   },
   {
     "id": "16",
+    "title": "建筑速写 · 01",
+    "category": "空间与建筑表现",
+    "categoryKey": "space-architecture",
+    "image": "/assets/建筑速写/建筑速写_01.jpg",
+    "year": "2024",
+    "medium": "钢笔淡彩 / 秀丽笔速写",
+    "dimensions": "A4",
+    "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
+  },
+  {
+    "id": "17",
+    "title": "建筑速写 · 02",
+    "category": "空间与建筑表现",
+    "categoryKey": "space-architecture",
+    "image": "/assets/建筑速写/建筑速写_02.jpg",
+    "year": "2024",
+    "medium": "钢笔淡彩 / 秀丽笔速写",
+    "dimensions": "A4",
+    "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
+  },
+  {
+    "id": "18",
+    "title": "建筑速写 · 03",
+    "category": "空间与建筑表现",
+    "categoryKey": "space-architecture",
+    "image": "/assets/建筑速写/建筑速写_03.jpg",
+    "year": "2024",
+    "medium": "钢笔淡彩 / 秀丽笔速写",
+    "dimensions": "A4",
+    "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
+  },
+  {
+    "id": "19",
+    "title": "建筑速写 · 04",
+    "category": "空间与建筑表现",
+    "categoryKey": "space-architecture",
+    "image": "/assets/建筑速写/建筑速写_04.jpg",
+    "year": "2024",
+    "medium": "钢笔淡彩 / 秀丽笔速写",
+    "dimensions": "A4",
+    "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
+  },
+  {
+    "id": "20",
+    "title": "建筑速写 · 05",
+    "category": "空间与建筑表现",
+    "categoryKey": "space-architecture",
+    "image": "/assets/建筑速写/建筑速写_05.jpg",
+    "year": "2024",
+    "medium": "钢笔淡彩 / 秀丽笔速写",
+    "dimensions": "A4",
+    "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
+  },
+  {
+    "id": "21",
+    "title": "建筑速写 · 06",
+    "category": "空间与建筑表现",
+    "categoryKey": "space-architecture",
+    "image": "/assets/建筑速写/建筑速写_06.jpg",
+    "year": "2024",
+    "medium": "钢笔淡彩 / 秀丽笔速写",
+    "dimensions": "A4",
+    "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
+  },
+  {
+    "id": "22",
+    "title": "建筑速写 · 07",
+    "category": "空间与建筑表现",
+    "categoryKey": "space-architecture",
+    "image": "/assets/建筑速写/建筑速写_07.jpg",
+    "year": "2024",
+    "medium": "钢笔淡彩 / 秀丽笔速写",
+    "dimensions": "A4",
+    "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
+  },
+  {
+    "id": "23",
+    "title": "建筑速写 · 08",
+    "category": "空间与建筑表现",
+    "categoryKey": "space-architecture",
+    "image": "/assets/建筑速写/建筑速写_08.jpg",
+    "year": "2024",
+    "medium": "钢笔淡彩 / 秀丽笔速写",
+    "dimensions": "A4",
+    "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
+  },
+  {
+    "id": "24",
     "title": "建筑速写 · 09",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
@@ -204,7 +292,7 @@ export const artworks = [
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
-    "id": "17",
+    "id": "25",
     "title": "建筑速写 · 10",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
@@ -215,7 +303,7 @@ export const artworks = [
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
-    "id": "18",
+    "id": "26",
     "title": "建筑速写 · 11",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
@@ -226,7 +314,7 @@ export const artworks = [
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
-    "id": "19",
+    "id": "27",
     "title": "建筑速写 · 12",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
@@ -237,7 +325,7 @@ export const artworks = [
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
-    "id": "20",
+    "id": "28",
     "title": "建筑速写 · 13",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
@@ -248,7 +336,7 @@ export const artworks = [
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
-    "id": "21",
+    "id": "29",
     "title": "建筑速写 · 14",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
@@ -259,7 +347,7 @@ export const artworks = [
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
-    "id": "22",
+    "id": "30",
     "title": "建筑速写 · 15",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
@@ -270,7 +358,7 @@ export const artworks = [
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
-    "id": "23",
+    "id": "31",
     "title": "建筑速写 · 16",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
@@ -281,7 +369,7 @@ export const artworks = [
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
-    "id": "24",
+    "id": "32",
     "title": "建筑速写 · 17",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
@@ -292,7 +380,7 @@ export const artworks = [
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
-    "id": "25",
+    "id": "33",
     "title": "建筑速写 · 18",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
@@ -303,7 +391,7 @@ export const artworks = [
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
-    "id": "26",
+    "id": "34",
     "title": "建筑速写 · 19",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
@@ -314,7 +402,7 @@ export const artworks = [
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
-    "id": "27",
+    "id": "35",
     "title": "建筑速写 · 20",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
@@ -325,7 +413,7 @@ export const artworks = [
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
-    "id": "28",
+    "id": "36",
     "title": "建筑速写 · 21",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
@@ -336,99 +424,11 @@ export const artworks = [
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
-    "id": "29",
+    "id": "37",
     "title": "建筑速写 · 22",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_22.jpg",
-    "year": "2024",
-    "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
-    "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
-  },
-  {
-    "id": "30",
-    "title": "建筑速写 · 23",
-    "category": "空间与建筑表现",
-    "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_23.jpg",
-    "year": "2024",
-    "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
-    "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
-  },
-  {
-    "id": "31",
-    "title": "建筑速写 · 24",
-    "category": "空间与建筑表现",
-    "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_24.jpg",
-    "year": "2024",
-    "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
-    "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
-  },
-  {
-    "id": "32",
-    "title": "建筑速写 · 25",
-    "category": "空间与建筑表现",
-    "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_25.jpg",
-    "year": "2024",
-    "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
-    "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
-  },
-  {
-    "id": "33",
-    "title": "建筑速写 · 26",
-    "category": "空间与建筑表现",
-    "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_26.jpg",
-    "year": "2024",
-    "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
-    "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
-  },
-  {
-    "id": "34",
-    "title": "建筑速写 · 27",
-    "category": "空间与建筑表现",
-    "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_27.jpg",
-    "year": "2024",
-    "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
-    "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
-  },
-  {
-    "id": "35",
-    "title": "建筑速写 · 28",
-    "category": "空间与建筑表现",
-    "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_28.jpg",
-    "year": "2024",
-    "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
-    "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
-  },
-  {
-    "id": "36",
-    "title": "建筑速写 · 29",
-    "category": "空间与建筑表现",
-    "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_29.jpg",
-    "year": "2024",
-    "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
-    "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
-  },
-  {
-    "id": "37",
-    "title": "建筑速写 · 30",
-    "category": "空间与建筑表现",
-    "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_30.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",

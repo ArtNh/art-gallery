@@ -38,8 +38,9 @@ function getFilesRecursively(dir, fileList = []) {
 // First, rename the files physically
 const files = getFilesRecursively(ASSETS_DIR);
 
-// Group high-school files to rename sequentially
+// Group high-school and architectural sketch files to rename sequentially
 const highSchoolFiles = [];
+const architectureSketches = [];
 const otherFiles = [];
 
 files.forEach(filePath => {
@@ -50,6 +51,8 @@ files.forEach(filePath => {
 
   if (parentFolder === '高中时期部分作品') {
     highSchoolFiles.push(filePath);
+  } else if (parentFolder === '建筑速写' && filename !== '流水别墅.jpg' && !filename.startsWith('建筑速写_流水别墅')) {
+    architectureSketches.push(filePath);
   } else {
     otherFiles.push(filePath);
   }
@@ -58,6 +61,9 @@ files.forEach(filePath => {
 // Sort high school files by name (which contains dates) for consistent index renaming
 highSchoolFiles.sort((a, b) => path.basename(a).localeCompare(path.basename(b)));
 
+// Sort architecture sketches by name (with numeric sort) for consistent index renaming
+architectureSketches.sort((a, b) => path.basename(a).localeCompare(path.basename(b), undefined, { numeric: true, sensitivity: 'base' }));
+
 const renameOperations = [];
 
 // Handle high school files renaming
@@ -65,6 +71,15 @@ highSchoolFiles.forEach((oldPath, index) => {
   const ext = path.extname(oldPath);
   const indexStr = String(index + 1).padStart(2, '0');
   const newFilename = `高中作品_造型基础_${indexStr}${ext}`;
+  const newPath = path.join(path.dirname(oldPath), newFilename);
+  renameOperations.push({ oldPath, newPath });
+});
+
+// Handle architecture sketches renaming (01 to 22)
+architectureSketches.forEach((oldPath, index) => {
+  const ext = path.extname(oldPath);
+  const indexStr = String(index + 1).padStart(2, '0');
+  const newFilename = `建筑速写_${indexStr}${ext}`;
   const newPath = path.join(path.dirname(oldPath), newFilename);
   renameOperations.push({ oldPath, newPath });
 });
@@ -87,12 +102,6 @@ otherFiles.forEach(oldPath => {
   } else if (parentFolder === '建筑速写') {
     if (filename === '流水别墅.jpg') {
       newFilename = '建筑速写_流水别墅.jpg';
-    } else if (filename.includes('乡村场景')) {
-      const match = filename.match(/\d+/);
-      if (match) {
-        const num = match[0].padStart(2, '0');
-        newFilename = `建筑速写_${num}${ext}`;
-      }
     }
   } else if (parentFolder === '手绘表现技法') {
     if (filename === '2.jpg') {
