@@ -106,12 +106,14 @@ otherFiles.forEach(oldPath => {
   } else if (parentFolder === '手绘表现技法') {
     if (filename === '2.jpg') {
       newFilename = '手绘表现_家具设计速写.jpg';
-    } else if (filename.startsWith('绘画-抽象画_')) {
-      const num = filename.match(/\d+/)[0].padStart(2, '0');
-      newFilename = `手绘表现_抽象表现_${num}${ext}`;
-    } else if (filename.startsWith('绘画-线条艺术_')) {
-      const num = filename.match(/\d+/)[0].padStart(2, '0');
-      newFilename = `手绘表现_线条艺术_${num}${ext}`;
+    } else if (filename.startsWith('绘画-抽象画_') || filename.startsWith('手绘表现_抽象表现_')) {
+      const match = filename.match(/\d+/);
+      if (match) {
+        const num = match[0].padStart(2, '0');
+        newFilename = `手绘表现_01-${num}${ext}`;
+      }
+    } else if (filename.startsWith('绘画-线条艺术_') || filename.startsWith('手绘表现_线条艺术_') || filename === '线条艺术.jpg') {
+      newFilename = '线条艺术.jpg';
     }
   } else if (parentFolder === '素描与色彩') {
     if (filename.includes('20220918')) {
@@ -274,23 +276,21 @@ finalFiles.forEach(filePath => {
       dimensions = 'A4';
       description = '户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。';
     }
-  } else if (filename.startsWith('手绘表现_')) {
+  } else if (filename.startsWith('手绘表现_') || filename === '线条艺术.jpg') {
     if (filename.includes('家具设计速写')) {
       title = '现代家具组合手绘';
       medium = '针管笔勾线、马克笔快速上色';
       dimensions = 'A3';
       description = '室内空间设计表现训练，快速手绘不同材质家具组合（沙发、单椅、边几）的三维透视和色彩光感。';
-    } else if (filename.includes('抽象表现_')) {
-      const match = title.match(/\d+/);
+    } else if (filename.includes('抽象表现_') || filename.includes('手绘表现_01-')) {
+      const match = title.match(/(\d+)$/);
       const num = match ? match[0] : '';
       title = `手绘抽象技法练习 ${num}`;
       medium = '纸本针管笔 / 绘图笔';
       dimensions = 'A4';
       description = '手绘表现技法课练习。通过抽象几何体与点线面肌理，练习手绘线条控制力与构图均衡感。';
-    } else if (filename.includes('线条艺术_')) {
-      const match = title.match(/\d+/);
-      const num = match ? match[0] : '';
-      title = `空间线条艺术 ${num}`;
+    } else if (filename.includes('线条艺术') || filename === '线条艺术.jpg') {
+      title = '空间线条艺术';
       medium = '黑白线描、卡纸';
       dimensions = 'A4';
       description = '线条艺术表现，以高密度的规则线条流动营造出极简的三维空间曲面视错觉。';
