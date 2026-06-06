@@ -38,9 +38,10 @@ function getFilesRecursively(dir, fileList = []) {
 // First, rename the files physically
 const files = getFilesRecursively(ASSETS_DIR);
 
-// Group high-school and architectural sketch files to rename sequentially
+// Group sequential files
 const highSchoolFiles = [];
 const architectureSketches = [];
+const handDrawnAbstracts = [];
 const otherFiles = [];
 
 files.forEach(filePath => {
@@ -53,16 +54,17 @@ files.forEach(filePath => {
     highSchoolFiles.push(filePath);
   } else if (parentFolder === '建筑速写' && filename !== '流水别墅.jpg' && !filename.startsWith('建筑速写_流水别墅')) {
     architectureSketches.push(filePath);
+  } else if (parentFolder === '手绘表现技法' && filename !== '手绘表现_家具设计速写.jpg' && filename !== '2.jpg' && filename !== '线条艺术.jpg' && !filename.startsWith('手绘表现_线条艺术') && !filename.startsWith('绘画-线条艺术')) {
+    handDrawnAbstracts.push(filePath);
   } else {
     otherFiles.push(filePath);
   }
 });
 
-// Sort high school files by name (which contains dates) for consistent index renaming
+// Sort files
 highSchoolFiles.sort((a, b) => path.basename(a).localeCompare(path.basename(b)));
-
-// Sort architecture sketches by name (with numeric sort) for consistent index renaming
 architectureSketches.sort((a, b) => path.basename(a).localeCompare(path.basename(b), undefined, { numeric: true, sensitivity: 'base' }));
+handDrawnAbstracts.sort((a, b) => path.basename(a).localeCompare(path.basename(b), undefined, { numeric: true, sensitivity: 'base' }));
 
 const renameOperations = [];
 
@@ -80,6 +82,15 @@ architectureSketches.forEach((oldPath, index) => {
   const ext = path.extname(oldPath);
   const indexStr = String(index + 1).padStart(2, '0');
   const newFilename = `建筑速写_${indexStr}${ext}`;
+  const newPath = path.join(path.dirname(oldPath), newFilename);
+  renameOperations.push({ oldPath, newPath });
+});
+
+// Handle hand-drawn abstracts renaming (01 to 18)
+handDrawnAbstracts.forEach((oldPath, index) => {
+  const ext = path.extname(oldPath);
+  const indexStr = String(index + 1).padStart(2, '0');
+  const newFilename = `手绘表现_${indexStr}${ext}`;
   const newPath = path.join(path.dirname(oldPath), newFilename);
   renameOperations.push({ oldPath, newPath });
 });
@@ -106,12 +117,6 @@ otherFiles.forEach(oldPath => {
   } else if (parentFolder === '手绘表现技法') {
     if (filename === '2.jpg') {
       newFilename = '手绘表现_家具设计速写.jpg';
-    } else if (filename.startsWith('绘画-抽象画_') || filename.startsWith('手绘表现_抽象表现_')) {
-      const match = filename.match(/\d+/);
-      if (match) {
-        const num = match[0].padStart(2, '0');
-        newFilename = `手绘表现_01-${num}${ext}`;
-      }
     } else if (filename.startsWith('绘画-线条艺术_') || filename.startsWith('手绘表现_线条艺术_') || filename === '线条艺术.jpg') {
       newFilename = '线条艺术.jpg';
     }
@@ -282,7 +287,7 @@ finalFiles.forEach(filePath => {
       medium = '针管笔勾线、马克笔快速上色';
       dimensions = 'A3';
       description = '室内空间设计表现训练，快速手绘不同材质家具组合（沙发、单椅、边几）的三维透视和色彩光感。';
-    } else if (filename.includes('抽象表现_') || filename.includes('手绘表现_01-')) {
+    } else if (/^手绘表现_\d+$/.test(title) || filename.includes('抽象表现_') || filename.includes('手绘表现_01-')) {
       const match = title.match(/(\d+)$/);
       const num = match ? match[0] : '';
       title = `手绘抽象技法练习 ${num}`;
