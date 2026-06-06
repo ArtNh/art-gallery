@@ -1,12 +1,12 @@
 import React, { useState, useEffect } from 'react';
-import { categories, artworks } from './data/artworks';
+import { categories, artworks, coverArtworks } from './data/artworks';
 
 function App() {
   const [activeTab, setActiveTab] = useState('home'); // 'home' | 'gallery'
   const [selectedFilter, setSelectedFilter] = useState('all');
   const [activeArtwork, setActiveArtwork] = useState(null);
 
-  // Filtered artworks list
+  // Filtered artworks list for the Gallery page
   const filteredArtworks = selectedFilter === 'all'
     ? artworks
     : artworks.filter(art => art.categoryKey === selectedFilter);
@@ -41,17 +41,20 @@ function App() {
 
   const navigateArtwork = (direction) => {
     if (!activeArtwork) return;
-    const currentIndex = filteredArtworks.findIndex(art => art.id === activeArtwork.id);
+    
+    // Choose list based on the type of active artwork
+    const list = activeArtwork.id.startsWith('cover-') ? coverArtworks : filteredArtworks;
+    const currentIndex = list.findIndex(art => art.id === activeArtwork.id);
     if (currentIndex === -1) return;
 
     let newIndex = currentIndex + direction;
-    if (newIndex >= filteredArtworks.length) {
+    if (newIndex >= list.length) {
       newIndex = 0;
     } else if (newIndex < 0) {
-      newIndex = filteredArtworks.length - 1;
+      newIndex = list.length - 1;
     }
 
-    setActiveArtwork(filteredArtworks[newIndex]);
+    setActiveArtwork(list[newIndex]);
   };
 
   return (
@@ -71,7 +74,10 @@ function App() {
             首页
           </button>
           <button 
-            onClick={() => setActiveTab('gallery')} 
+            onClick={() => {
+              setActiveTab('gallery');
+              setSelectedFilter('all');
+            }} 
             className={`nav-item ${activeTab === 'gallery' ? 'active' : ''}`}
             style={{ background: 'none', border: 'none', cursor: 'pointer' }}
           >
@@ -92,6 +98,28 @@ function App() {
               毕业于陕西理工大学环境设计专业。致力于在空间设计与感性表现之间寻求平衡，
               通过数字绘画、建筑表现、3D 渲染与传统手绘，探索空间与情绪的共鸣。
             </p>
+          </section>
+
+          {/* New Pinned Cover Gallery Section */}
+          <section className="cover-section">
+            <h3 className="section-title">封面画作 / COVER ARTWORKS</h3>
+            <div className="home-cover-gallery">
+              {coverArtworks.map((art) => (
+                <div 
+                  key={art.id} 
+                  className="cover-item"
+                  onClick={() => openLightbox(art)}
+                >
+                  <div className="cover-image-wrapper">
+                    <img src={art.image} alt={art.title} className="cover-image" />
+                  </div>
+                  <div className="cover-info">
+                    <h4 className="cover-title">{art.title}</h4>
+                    <p className="cover-meta">{art.category} · {art.year}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
           </section>
 
           {/* Specialties / Core Disciplines */}
@@ -118,7 +146,10 @@ function App() {
 
           {/* Explore Gallery CTA */}
           <section className="cta-section">
-            <button className="cta-button" onClick={() => setActiveTab('gallery')}>
+            <button className="cta-button" onClick={() => {
+              setActiveTab('gallery');
+              setSelectedFilter('all');
+            }}>
               探索作品画廊 Explore Gallery
               <svg className="cta-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
                 <path d="M5 12h14M12 5l7 7-7 7" strokeLinecap="round" strokeLinejoin="round"/>
@@ -222,7 +253,10 @@ function App() {
             关于我
           </button>
           <button 
-            onClick={() => setActiveTab('gallery')} 
+            onClick={() => {
+              setActiveTab('gallery');
+              setSelectedFilter('all');
+            }} 
             className="footer-link-btn"
             style={{ background: 'none', border: 'none', color: 'inherit', font: 'inherit', cursor: 'pointer', marginLeft: '1.5rem' }}
           >
