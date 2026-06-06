@@ -200,7 +200,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_01.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -211,7 +211,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_02.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -222,7 +222,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_03.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -233,7 +233,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_04.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -244,7 +244,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_05.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -255,7 +255,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_06.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -266,7 +266,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_07.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -277,7 +277,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_08.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -288,7 +288,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_09.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -299,7 +299,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_10.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -310,7 +310,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_11.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -321,7 +321,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_12.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -332,7 +332,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_13.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -343,7 +343,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_14.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -354,7 +354,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_15.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -365,7 +365,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_16.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -376,7 +376,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_17.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -387,7 +387,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_18.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -398,7 +398,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_19.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -409,7 +409,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_20.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -420,7 +420,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_21.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -431,7 +431,7 @@ export const artworks = [
     "image": "/assets/建筑速写/建筑速写_22.jpg",
     "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
-    "dimensions": "A4",
+    "dimensions": "A3",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
   },
   {
@@ -755,69 +755,69 @@ export const artworks = [
   },
   {
     "id": "67",
-    "title": "彩铅_杰瑞鼠",
+    "title": "彩铅临摹 · 杰瑞鼠",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
     "image": "/assets/素描与色彩/彩铅_杰瑞鼠.jpg",
     "year": "2022",
-    "medium": "综合介质",
-    "dimensions": "A4",
-    "description": ""
+    "medium": "素描纸、彩色铅笔",
+    "dimensions": "4K",
+    "description": "大一彩铅基础临摹练习，细腻刻画卡通经典角色杰瑞鼠的动态神情与色彩明暗渐变。"
   },
   {
     "id": "68",
-    "title": "素描01",
+    "title": "素描线条艺术 01",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
     "image": "/assets/素描与色彩/素描01.jpg",
     "year": "2022",
-    "medium": "综合介质",
-    "dimensions": "A4",
-    "description": ""
+    "medium": "铅笔 / 炭笔线条",
+    "dimensions": "4K",
+    "description": "造型基础线条训练，通过线条强弱、疏密排线，构建几何体的光影虚实与空间进深。"
   },
   {
     "id": "69",
-    "title": "素描02",
+    "title": "素描线条艺术 02",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
     "image": "/assets/素描与色彩/素描02.jpg",
     "year": "2022",
-    "medium": "综合介质",
-    "dimensions": "A4",
-    "description": ""
+    "medium": "铅笔 / 炭笔线条",
+    "dimensions": "4K",
+    "description": "造型基础线条训练，通过线条强弱、疏密排线，构建几何体的光影虚实与空间进深。"
   },
   {
     "id": "70",
-    "title": "素描03",
+    "title": "素描线条艺术 03",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
     "image": "/assets/素描与色彩/素描03.jpg",
     "year": "2022",
-    "medium": "综合介质",
-    "dimensions": "A4",
-    "description": ""
+    "medium": "铅笔 / 炭笔线条",
+    "dimensions": "4K",
+    "description": "造型基础线条训练，通过线条强弱、疏密排线，构建几何体的光影虚实与空间进深。"
   },
   {
     "id": "71",
-    "title": "素描04",
+    "title": "素描线条艺术 04",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
     "image": "/assets/素描与色彩/素描04.jpg",
     "year": "2022",
-    "medium": "综合介质",
-    "dimensions": "A4",
-    "description": ""
+    "medium": "铅笔 / 炭笔线条",
+    "dimensions": "4K",
+    "description": "造型基础线条训练，通过线条强弱、疏密排线，构建几何体的光影虚实与空间进深。"
   },
   {
     "id": "72",
-    "title": "素描05",
+    "title": "素描线条艺术 05",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
     "image": "/assets/素描与色彩/素描05.jpg",
     "year": "2022",
-    "medium": "综合介质",
-    "dimensions": "A4",
-    "description": ""
+    "medium": "铅笔 / 炭笔线条",
+    "dimensions": "4K",
+    "description": "造型基础线条训练，通过线条强弱、疏密排线，构建几何体的光影虚实与空间进深。"
   },
   {
     "id": "73",
@@ -832,36 +832,36 @@ export const artworks = [
   },
   {
     "id": "74",
-    "title": "速写_少女面容01",
+    "title": "面容 · 少女肖像素描 (一)",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
     "image": "/assets/素描与色彩/速写_少女面容01.jpg",
     "year": "2022",
-    "medium": "综合介质",
-    "dimensions": "A4",
-    "description": ""
+    "medium": "素描纸、炭笔、纸擦笔",
+    "dimensions": "4K",
+    "description": "大一造型基础课肖像习作。通过写意排线和局部炭笔深入，展现人物神态中的伤感与细腻情感。"
   },
   {
     "id": "75",
-    "title": "速写_少女面容02",
+    "title": "面容 · 少女肖像素描 (二)",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
     "image": "/assets/素描与色彩/速写_少女面容02.jpg",
     "year": "2022",
-    "medium": "综合介质",
-    "dimensions": "A4",
-    "description": ""
+    "medium": "素描纸、炭笔、纸笔",
+    "dimensions": "4K",
+    "description": "大一造型基础课肖像习作。着重于面部骨骼结构的精准把握与五官光影强对比的艺术化处理。"
   },
   {
     "id": "76",
-    "title": "钢笔画_骨骼与眼睛",
+    "title": "超现实主义探索 · 骨骼与眼睛",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
     "image": "/assets/素描与色彩/钢笔画_骨骼与眼睛.jpg",
     "year": "2022",
-    "medium": "综合介质",
-    "dimensions": "A4",
-    "description": ""
+    "medium": "卡纸、钢笔线描",
+    "dimensions": "4K",
+    "description": "大二超现实手绘插画练习。以树枝和骨骼搭建外框，聚焦中心逼真的眼睛，传达一种窥探与重生的视觉隐喻。"
   },
   {
     "id": "77",

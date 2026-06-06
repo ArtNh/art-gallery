@@ -284,7 +284,7 @@ finalFiles.forEach(filePath => {
       const num = match ? match[0] : '';
       title = `建筑速写 · ${num}`;
       medium = '钢笔淡彩 / 秀丽笔速写';
-      dimensions = 'A4';
+      dimensions = 'A3';
       description = '户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。';
     }
   } else if (filename.startsWith('手绘表现_') || filename === '线条艺术.jpg') {
@@ -306,33 +306,33 @@ finalFiles.forEach(filePath => {
       dimensions = 'A4';
       description = '线条艺术表现，以高密度的规则线条流动营造出极简的三维空间曲面视错觉。';
     }
-  } else if (filename.startsWith('素描与色彩_')) {
+  } else if (filename.startsWith('素描与色彩_') || parentFolder === '素描与色彩') {
     if (filename.includes('彩铅_杰瑞鼠')) {
       title = '彩铅临摹 · 杰瑞鼠';
       medium = '素描纸、彩色铅笔';
-      dimensions = 'A4';
+      dimensions = '4K';
       description = '大一彩铅基础临摹练习，细腻刻画卡通经典角色杰瑞鼠的动态神情与色彩明暗渐变。';
     } else if (filename.includes('速写_少女面容01')) {
       title = '面容 · 少女肖像素描 (一)';
       medium = '素描纸、炭笔、纸擦笔';
-      dimensions = 'A3';
+      dimensions = '4K';
       description = '大一造型基础课肖像习作。通过写意排线和局部炭笔深入，展现人物神态中的伤感与细腻情感。';
     } else if (filename.includes('速写_少女面容02')) {
       title = '面容 · 少女肖像素描 (二)';
       medium = '素描纸、炭笔、纸笔';
-      dimensions = 'A3';
+      dimensions = '4K';
       description = '大一造型基础课肖像习作。着重于面部骨骼结构的精准把握与五官光影强对比的艺术化处理。';
     } else if (filename.includes('钢笔画_骨骼与眼睛')) {
       title = '超现实主义探索 · 骨骼与眼睛';
       medium = '卡纸、钢笔线描';
-      dimensions = 'A4';
+      dimensions = '4K';
       description = '大二超现实手绘插画练习。以树枝和骨骼搭建外框，聚焦中心逼真的眼睛，传达一种窥探与重生的视觉隐喻。';
-    } else if (filename.includes('线条艺术_')) {
+    } else if (filename.includes('线条艺术_') || filename.startsWith('素描0')) {
       const match = title.match(/\d+/);
       const num = match ? match[0] : '';
       title = `素描线条艺术 ${num}`;
       medium = '铅笔 / 炭笔线条';
-      dimensions = 'A3';
+      dimensions = '4K';
       description = '造型基础线条训练，通过线条强弱、疏密排线，构建几何体的光影虚实与空间进深。';
     }
   } else if (filename.startsWith('版式设计_')) {
