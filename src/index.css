@@ -923,10 +923,7 @@ body {
   stroke-dashoffset: 800;
   animation: drawLine 10s linear infinite;
 }
-  stroke-dasharray: 200;
-  stroke-dashoffset: 200;
-  animation: drawLine 6s linear infinite;
-}
+
 @keyframes drawLine {
   to {stroke-dashoffset: 0;}
 }
