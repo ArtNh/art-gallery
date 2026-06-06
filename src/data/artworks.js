@@ -673,7 +673,7 @@ export const artworks = [
     "image": "/assets/版式设计/版式设计_欧阳娜娜 拼贴女像.jpg",
     "year": "2024",
     "medium": "平面版式设计、数字合成 (Photoshop)",
-    "dimensions": "1920 x 1080 px",
+    "dimensions": "A4",
     "description": "大三版式设计课程作业。探讨网格系统与图文排版的黄金比例，涵盖时尚、艺术展、美妆拼贴等主题。"
   },
   {
@@ -684,7 +684,7 @@ export const artworks = [
     "image": "/assets/版式设计/版式设计_秀场模特 砖墙外景拼贴.jpg",
     "year": "2024",
     "medium": "平面版式设计、数字合成 (Photoshop)",
-    "dimensions": "1920 x 1080 px",
+    "dimensions": "A4",
     "description": "大三版式设计课程作业。探讨网格系统与图文排版的黄金比例，涵盖时尚、艺术展、美妆拼贴等主题。"
   },
   {
@@ -695,7 +695,7 @@ export const artworks = [
     "image": "/assets/版式设计/版式设计_经典将映 艺术舞者与黑白人像拼贴.jpg",
     "year": "2024",
     "medium": "平面版式设计、数字合成 (Photoshop)",
-    "dimensions": "1920 x 1080 px",
+    "dimensions": "A4",
     "description": "大三版式设计课程作业。探讨网格系统与图文排版的黄金比例，涵盖时尚、艺术展、美妆拼贴等主题。"
   },
   {
@@ -706,7 +706,7 @@ export const artworks = [
     "image": "/assets/版式设计/版式设计_网格拼贴 蓝色调图文设计.jpg",
     "year": "2024",
     "medium": "平面版式设计、数字合成 (Photoshop)",
-    "dimensions": "1920 x 1080 px",
+    "dimensions": "A4",
     "description": "大三版式设计课程作业。探讨网格系统与图文排版的黄金比例，涵盖时尚、艺术展、美妆拼贴等主题。"
   },
   {
@@ -717,7 +717,7 @@ export const artworks = [
     "image": "/assets/版式设计/版式设计_费加罗拼贴 艺术字与女孩人像.jpg",
     "year": "2024",
     "medium": "平面版式设计、数字合成 (Photoshop)",
-    "dimensions": "1920 x 1080 px",
+    "dimensions": "A4",
     "description": "大三版式设计课程作业。探讨网格系统与图文排版的黄金比例，涵盖时尚、艺术展、美妆拼贴等主题。"
   },
   {
@@ -728,7 +728,7 @@ export const artworks = [
     "image": "/assets/版式设计/版式设计_路布廷唇膏 剪报复古拼贴.jpg",
     "year": "2024",
     "medium": "平面版式设计、数字合成 (Photoshop)",
-    "dimensions": "1920 x 1080 px",
+    "dimensions": "A4",
     "description": "大三版式设计课程作业。探讨网格系统与图文排版的黄金比例，涵盖时尚、艺术展、美妆拼贴等主题。"
   },
   {
@@ -739,7 +739,7 @@ export const artworks = [
     "image": "/assets/版式设计/版式设计_迪奥与红粉礼服 复古剪报拼贴.jpg",
     "year": "2024",
     "medium": "平面版式设计、数字合成 (Photoshop)",
-    "dimensions": "1920 x 1080 px",
+    "dimensions": "A4",
     "description": "大三版式设计课程作业。探讨网格系统与图文排版的黄金比例，涵盖时尚、艺术展、美妆拼贴等主题。"
   },
   {
@@ -750,7 +750,7 @@ export const artworks = [
     "image": "/assets/版式设计/版式设计_飞盘主题 绿色调拼贴.jpg",
     "year": "2024",
     "medium": "平面版式设计、数字合成 (Photoshop)",
-    "dimensions": "1920 x 1080 px",
+    "dimensions": "A4",
     "description": "大三版式设计课程作业。探讨网格系统与图文排版的黄金比例，涵盖时尚、艺术展、美妆拼贴等主题。"
   },
   {

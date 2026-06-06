@@ -335,11 +335,11 @@ finalFiles.forEach(filePath => {
       dimensions = '4K';
       description = '造型基础线条训练，通过线条强弱、疏密排线，构建几何体的光影虚实与空间进深。';
     }
-  } else if (filename.startsWith('版式设计_')) {
+  } else if (filename.startsWith('版式设计_') || parentFolder === '版式设计') {
     const cleanName = title.replace('版式设计_', '');
     title = `版式设计 · ${cleanName}`;
     medium = '平面版式设计、数字合成 (Photoshop)';
-    dimensions = '1920 x 1080 px';
+    dimensions = 'A4';
     description = '大三版式设计课程作业。探讨网格系统与图文排版的黄金比例，涵盖时尚、艺术展、美妆拼贴等主题。';
   } else if (filename.startsWith('高中作品_') || parentFolder === '高中时期部分作品') {
     const match = title.match(/\d+/);
