@@ -8,6 +8,7 @@
   --fg-secondary: #a1a1aa;
   --fg-muted: #52525b;
   --accent: #93c5fd;         /* 冰蓝色 */
+  --bg-line-color: #93c5fd; /* 背景线条颜色 */
   --accent-light: #bfdbfe;
   --accent-rgb: 147, 197, 253;
   --border: #27272a;
@@ -906,6 +907,27 @@ body {
     opacity: 1;
     transform: scale(1);
   }
+}
+/* Background architecture animation */
+.bg-architecture {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  background: url('/bg-architecture.svg') center/cover no-repeat;
+}
+.bg-architecture path {
+  stroke: #ffffff;
+  stroke-dasharray: 800;
+  stroke-dashoffset: 800;
+  animation: drawLine 10s linear infinite;
+}
+  stroke-dasharray: 200;
+  stroke-dashoffset: 200;
+  animation: drawLine 6s linear infinite;
+}
+@keyframes drawLine {
+  to {stroke-dashoffset: 0;}
 }
 
 /* Utilities */

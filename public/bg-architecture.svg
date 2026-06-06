@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <!-- Enhanced architectural line sketch for background -->
+  <path d="M0 0 L800 600" stroke="var(--bg-line-color)" stroke-width="8" stroke-linecap="round" stroke-dasharray="800" stroke-dashoffset="800" />
+  <path d="M0 600 L800 0" stroke="var(--bg-line-color)" stroke-width="8" stroke-linecap="round" stroke-dasharray="800" stroke-dashoffset="800" />
+  <path d="M400 0 L400 600" stroke="var(--bg-line-color)" stroke-width="8" stroke-linecap="round" stroke-dasharray="800" stroke-dashoffset="800" />
+  <path d="M0 300 L800 300" stroke="var(--bg-line-color)" stroke-width="8" stroke-linecap="round" stroke-dasharray="800" stroke-dashoffset="800" />
+</svg>
+  <!-- Enhanced architectural line sketch for background -->
+  <path d="M0 0 L800 600" stroke="var(--bg-line-color)" stroke-width="5" stroke-linecap="round" stroke-dasharray="400" stroke-dashoffset="400" />
+  <path d="M0 600 L800 0" stroke="var(--bg-line-color)" stroke-width="5" stroke-linecap="round" stroke-dasharray="400" stroke-dashoffset="400" />
+  <path d="M400 0 L400 600" stroke="var(--bg-line-color)" stroke-width="5" stroke-linecap="round" stroke-dasharray="400" stroke-dashoffset="400" />
+  <path d="M0 300 L800 300" stroke="var(--bg-line-color)" stroke-width="5" stroke-linecap="round" stroke-dasharray="400" stroke-dashoffset="400" />
+</svg>
+  <!-- Simple architectural line sketch for background -->
+  <path d="M100 500 L200 400 L300 500 L400 300 L500 500" stroke="var(--bg-line-color)" stroke-width="3" stroke-linecap="round" stroke-dasharray="200" stroke-dashoffset="200" />
+  <path d="M150 450 L250 350 L350 450 L450 250 L550 450" stroke="var(--bg-line-color)" stroke-width="3" stroke-linecap="round" stroke-dasharray="200" stroke-dashoffset="200" />
+  <path d="M200 400 L300 300 L400 400 L500 200 L600 400" stroke="var(--bg-line-color)" stroke-width="3" stroke-linecap="round" stroke-dasharray="200" stroke-dashoffset="200" />
+</svg>
+  <!-- Simple architectural line sketch for background -->
+  <path d="M100 500 L200 400 L300 500 L400 300 L500 500" stroke="var(--bg-line-color)" stroke-width="2" stroke-linecap="round" stroke-dasharray="200" stroke-dashoffset="200" />
+  <path d="M150 450 L250 350 L350 450 L450 250 L550 450" stroke="var(--bg-line-color)" stroke-width="2" stroke-linecap="round" stroke-dasharray="200" stroke-dashoffset="200" />
+  <path d="M200 400 L300 300 L400 400 L500 200 L600 400" stroke="var(--bg-line-color)" stroke-width="2" stroke-linecap="round" stroke-dasharray="200" stroke-dashoffset="200" />
+</svg>
+  <!-- Simple architectural line sketch for background -->
+  <path d="M100 500 L200 400 L300 500 L400 300 L500 500" stroke="var(--bg-line-color)" stroke-width="1" stroke-linecap="round" stroke-dasharray="200" stroke-dashoffset="200" />
+  <path d="M150 450 L250 350 L350 450 L450 250 L550 450" stroke="var(--bg-line-color)" stroke-width="1" stroke-linecap="round" stroke-dasharray="200" stroke-dashoffset="200" />
+  <path d="M200 400 L300 300 L400 400 L500 200 L600 400" stroke="var(--bg-line-color)" stroke-width="1" stroke-linecap="round" stroke-dasharray="200" stroke-dashoffset="200" />
+</svg>

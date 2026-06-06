@@ -56,6 +56,7 @@ function App() {
 
   return (
     <div className="app-container">
+      <div className="bg-architecture" aria-hidden="true"></div>
       {/* Header Section */}
       <header className="app-header">
         <button onClick={() => setCurrentTab('home')} className="logo-group" style={{ background: 'none', border: 'none', textAlign: 'left' }}>
