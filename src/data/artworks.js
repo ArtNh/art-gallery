@@ -99,7 +99,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/平面构成/平面构成_发射.jpg",
-    "year": "2024",
+    "year": "2022",
     "medium": "卡纸、针管笔、绘图墨水",
     "dimensions": "30 x 30 cm",
     "description": "大二平面构成作业。探索点线面构成的视觉形式美感，重点研究“发射”的骨格律动与空间张力。"
@@ -110,7 +110,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/平面构成/平面构成_复合8项.jpg",
-    "year": "2024",
+    "year": "2022",
     "medium": "卡纸、针管笔、绘图墨水",
     "dimensions": "30 x 30 cm",
     "description": "大二平面构成作业。探索点线面构成的视觉形式美感，重点研究“复合8项”的骨格律动与空间张力。"
@@ -121,7 +121,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/平面构成/平面构成_对比.jpg",
-    "year": "2024",
+    "year": "2022",
     "medium": "卡纸、针管笔、绘图墨水",
     "dimensions": "30 x 30 cm",
     "description": "大二平面构成作业。探索点线面构成的视觉形式美感，重点研究“对比”的骨格律动与空间张力。"
@@ -132,7 +132,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/平面构成/平面构成_情感.jpg",
-    "year": "2024",
+    "year": "2022",
     "medium": "卡纸、针管笔、绘图墨水",
     "dimensions": "30 x 30 cm",
     "description": "大二平面构成作业。探索点线面构成的视觉形式美感，重点研究“情感”的骨格律动与空间张力。"
@@ -143,7 +143,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/平面构成/平面构成_渐变.jpg",
-    "year": "2024",
+    "year": "2022",
     "medium": "卡纸、针管笔、绘图墨水",
     "dimensions": "30 x 30 cm",
     "description": "大二平面构成作业。探索点线面构成的视觉形式美感，重点研究“渐变”的骨格律动与空间张力。"
@@ -154,7 +154,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/平面构成/平面构成_特异.jpg",
-    "year": "2024",
+    "year": "2022",
     "medium": "卡纸、针管笔、绘图墨水",
     "dimensions": "30 x 30 cm",
     "description": "大二平面构成作业。探索点线面构成的视觉形式美感，重点研究“特异”的骨格律动与空间张力。"
@@ -165,7 +165,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/平面构成/平面构成_空间.jpg",
-    "year": "2024",
+    "year": "2022",
     "medium": "卡纸、针管笔、绘图墨水",
     "dimensions": "30 x 30 cm",
     "description": "大二平面构成作业。探索点线面构成的视觉形式美感，重点研究“空间”的骨格律动与空间张力。"
@@ -176,7 +176,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/平面构成/平面构成_视错.jpg",
-    "year": "2024",
+    "year": "2022",
     "medium": "卡纸、针管笔、绘图墨水",
     "dimensions": "30 x 30 cm",
     "description": "大二平面构成作业。探索点线面构成的视觉形式美感，重点研究“视错”的骨格律动与空间张力。"
@@ -187,7 +187,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/平面构成/平面构成_重复.jpg",
-    "year": "2024",
+    "year": "2022",
     "medium": "卡纸、针管笔、绘图墨水",
     "dimensions": "30 x 30 cm",
     "description": "大二平面构成作业。探索点线面构成的视觉形式美感，重点研究“重复”的骨格律动与空间张力。"
@@ -198,7 +198,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_01.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -209,7 +209,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_02.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -220,7 +220,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_03.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -231,7 +231,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_04.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -242,7 +242,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_05.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -253,7 +253,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_06.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -264,7 +264,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_07.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -275,7 +275,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_08.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -286,7 +286,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_09.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -297,7 +297,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_10.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -308,7 +308,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_11.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -319,7 +319,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_12.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -330,7 +330,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_13.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -341,7 +341,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_14.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -352,7 +352,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_15.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -363,7 +363,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_16.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -374,7 +374,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_17.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -385,7 +385,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_18.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -396,7 +396,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_19.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -407,7 +407,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_20.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -418,7 +418,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_21.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -429,7 +429,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_22.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
     "description": "户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。"
@@ -440,7 +440,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/建筑速写/建筑速写_流水别墅.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "针管笔速写、马克笔表现",
     "dimensions": "A3",
     "description": "经典现代主义建筑赖特流水别墅的手绘写生表现，强调建筑体块与自然溪流山石的和谐统一。"
@@ -755,113 +755,113 @@ export const artworks = [
   },
   {
     "id": "67",
-    "title": "彩铅临摹 · 杰瑞鼠",
+    "title": "彩铅_杰瑞鼠",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
-    "image": "/assets/素描与色彩/素描与色彩_彩铅_杰瑞鼠.jpg",
+    "image": "/assets/素描与色彩/彩铅_杰瑞鼠.jpg",
     "year": "2022",
-    "medium": "素描纸、彩色铅笔",
+    "medium": "综合介质",
     "dimensions": "A4",
-    "description": "大一彩铅基础临摹练习，细腻刻画卡通经典角色杰瑞鼠的动态神情与色彩明暗渐变。"
+    "description": ""
   },
   {
     "id": "68",
-    "title": "素描线条艺术 03",
+    "title": "素描01",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
-    "image": "/assets/素描与色彩/素描与色彩_线条艺术_03.jpg",
-    "year": "2024",
-    "medium": "铅笔 / 炭笔线条",
-    "dimensions": "A3",
-    "description": "造型基础线条训练，通过线条强弱、疏密排线，构建几何体的光影虚实与空间进深。"
+    "image": "/assets/素描与色彩/素描01.jpg",
+    "year": "2022",
+    "medium": "综合介质",
+    "dimensions": "A4",
+    "description": ""
   },
   {
     "id": "69",
-    "title": "素描线条艺术 04",
+    "title": "素描02",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
-    "image": "/assets/素描与色彩/素描与色彩_线条艺术_04.jpg",
-    "year": "2024",
-    "medium": "铅笔 / 炭笔线条",
-    "dimensions": "A3",
-    "description": "造型基础线条训练，通过线条强弱、疏密排线，构建几何体的光影虚实与空间进深。"
+    "image": "/assets/素描与色彩/素描02.jpg",
+    "year": "2022",
+    "medium": "综合介质",
+    "dimensions": "A4",
+    "description": ""
   },
   {
     "id": "70",
-    "title": "素描线条艺术 05",
+    "title": "素描03",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
-    "image": "/assets/素描与色彩/素描与色彩_线条艺术_05.jpg",
-    "year": "2024",
-    "medium": "铅笔 / 炭笔线条",
-    "dimensions": "A3",
-    "description": "造型基础线条训练，通过线条强弱、疏密排线，构建几何体的光影虚实与空间进深。"
+    "image": "/assets/素描与色彩/素描03.jpg",
+    "year": "2022",
+    "medium": "综合介质",
+    "dimensions": "A4",
+    "description": ""
   },
   {
     "id": "71",
-    "title": "素描线条艺术 06",
+    "title": "素描04",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
-    "image": "/assets/素描与色彩/素描与色彩_线条艺术_06.jpg",
-    "year": "2024",
-    "medium": "铅笔 / 炭笔线条",
-    "dimensions": "A3",
-    "description": "造型基础线条训练，通过线条强弱、疏密排线，构建几何体的光影虚实与空间进深。"
+    "image": "/assets/素描与色彩/素描04.jpg",
+    "year": "2022",
+    "medium": "综合介质",
+    "dimensions": "A4",
+    "description": ""
   },
   {
     "id": "72",
-    "title": "素描线条艺术 07",
+    "title": "素描05",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
-    "image": "/assets/素描与色彩/素描与色彩_线条艺术_07.jpg",
-    "year": "2024",
-    "medium": "铅笔 / 炭笔线条",
-    "dimensions": "A3",
-    "description": "造型基础线条训练，通过线条强弱、疏密排线，构建几何体的光影虚实与空间进深。"
+    "image": "/assets/素描与色彩/素描05.jpg",
+    "year": "2022",
+    "medium": "综合介质",
+    "dimensions": "A4",
+    "description": ""
   },
   {
     "id": "73",
-    "title": "素描线条艺术 08",
+    "title": "色彩_",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
-    "image": "/assets/素描与色彩/素描与色彩_线条艺术_08.jpg",
-    "year": "2024",
-    "medium": "铅笔 / 炭笔线条",
-    "dimensions": "A3",
-    "description": "造型基础线条训练，通过线条强弱、疏密排线，构建几何体的光影虚实与空间进深。"
+    "image": "/assets/素描与色彩/色彩_.jpg",
+    "year": "2022",
+    "medium": "综合介质",
+    "dimensions": "A4",
+    "description": ""
   },
   {
     "id": "74",
-    "title": "面容 · 少女肖像素描 (一)",
+    "title": "速写_少女面容01",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
-    "image": "/assets/素描与色彩/素描与色彩_速写_少女面容01.jpg",
+    "image": "/assets/素描与色彩/速写_少女面容01.jpg",
     "year": "2022",
-    "medium": "素描纸、炭笔、纸擦笔",
-    "dimensions": "A3",
-    "description": "大一造型基础课肖像习作。通过写意排线和局部炭笔深入，展现人物神态中的伤感与细腻情感。"
+    "medium": "综合介质",
+    "dimensions": "A4",
+    "description": ""
   },
   {
     "id": "75",
-    "title": "面容 · 少女肖像素描 (二)",
+    "title": "速写_少女面容02",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
-    "image": "/assets/素描与色彩/素描与色彩_速写_少女面容02.jpg",
+    "image": "/assets/素描与色彩/速写_少女面容02.jpg",
     "year": "2022",
-    "medium": "素描纸、炭笔、纸笔",
-    "dimensions": "A3",
-    "description": "大一造型基础课肖像习作。着重于面部骨骼结构的精准把握与五官光影强对比的艺术化处理。"
+    "medium": "综合介质",
+    "dimensions": "A4",
+    "description": ""
   },
   {
     "id": "76",
-    "title": "超现实主义探索 · 骨骼与眼睛",
+    "title": "钢笔画_骨骼与眼睛",
     "category": "传统绘画与造型",
     "categoryKey": "fine-art-sketch",
-    "image": "/assets/素描与色彩/素描与色彩_钢笔画_骨骼与眼睛.jpg",
-    "year": "2023",
-    "medium": "卡纸、钢笔线描",
+    "image": "/assets/素描与色彩/钢笔画_骨骼与眼睛.jpg",
+    "year": "2022",
+    "medium": "综合介质",
     "dimensions": "A4",
-    "description": "大二超现实手绘插画练习。以树枝和骨骼搭建外框，聚焦中心逼真的眼睛，传达一种窥探与重生的视觉隐喻。"
+    "description": ""
   },
   {
     "id": "77",
@@ -869,7 +869,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/色彩构成/色彩构成_季节.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "水粉颜料、卡纸色卡",
     "dimensions": "30 x 30 cm",
     "description": "大二色彩构成作业。探索色彩要素的对比与调和，通过“季节”的配色方案表达特定的空间氛围或心理情绪。"
@@ -880,7 +880,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/色彩构成/色彩构成_对比.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "水粉颜料、卡纸色卡",
     "dimensions": "30 x 30 cm",
     "description": "大二色彩构成作业。探索色彩要素的对比与调和，通过“对比”的配色方案表达特定的空间氛围或心理情绪。"
@@ -891,7 +891,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/色彩构成/色彩构成_情绪.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "水粉颜料、卡纸色卡",
     "dimensions": "30 x 30 cm",
     "description": "大二色彩构成作业。探索色彩要素的对比与调和，通过“情绪”的配色方案表达特定的空间氛围或心理情绪。"
@@ -902,7 +902,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/色彩构成/色彩构成_渐变.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "水粉颜料、卡纸色卡",
     "dimensions": "30 x 30 cm",
     "description": "大二色彩构成作业。探索色彩要素的对比与调和，通过“渐变”的配色方案表达特定的空间氛围或心理情绪。"
@@ -913,7 +913,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/色彩构成/色彩构成_色环.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "水粉颜料、卡纸色卡",
     "dimensions": "30 x 30 cm",
     "description": "大二色彩构成作业。探索色彩要素的对比与调和，通过“色环”的配色方案表达特定的空间氛围或心理情绪。"
@@ -924,7 +924,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/色彩构成/色彩构成_马赛克熊出没.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "水粉颜料、卡纸色卡",
     "dimensions": "30 x 30 cm",
     "description": "大二色彩构成作业。探索色彩要素的对比与调和，通过“马赛克熊出没”的配色方案表达特定的空间氛围或心理情绪。"
@@ -935,7 +935,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/设计基础_图案基础.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "水粉颜料、绘图纸",
     "dimensions": "30 x 30 cm",
     "description": "大二装饰图案基础作业。绘制具有装饰美感的重复对称骨格图案，要求色彩过渡精准细腻。"
@@ -946,7 +946,7 @@ export const artworks = [
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
     "image": "/assets/设计基础_立体构成.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "卡纸板、裁纸刀",
     "dimensions": "30 x 30 cm",
     "description": "大二设计基础课作业。通过几何形体在不同深度纸板上的镂空与贴合，研究三维空间光影叠加原理。"
@@ -957,7 +957,7 @@ export const artworks = [
     "category": "设计基础与构成",
     "categoryKey": "design-composition",
     "image": "/assets/设计基础_装饰画_青蛙与留声机.jpg",
-    "year": "2024",
+    "year": "2023",
     "medium": "水粉、纸本重彩",
     "dimensions": "A3",
     "description": "大二装饰画作业。超现实意象组合，使用重彩水粉绘制听音乐的青蛙，呈现独特的平面装饰美感。"

@@ -239,19 +239,25 @@ finalFiles.forEach(filePath => {
   }
 
   // Parse years
-  const yearMatch = filename.match(/202\d/);
-  if (yearMatch) {
-    year = yearMatch[0];
-  } else if (filename.startsWith('高中作品_')) {
-    year = '2021';
-  } else if (filename.includes('杰瑞鼠') || filename.includes('少女面容')) {
+  if (parentFolder === '平面构成' || filename.startsWith('平面构成_') || parentFolder === '素描与色彩' || filename.startsWith('素描与色彩_')) {
     year = '2022';
-  } else if (filename.includes('骨骼与眼睛')) {
+  } else if (parentFolder === '色彩构成' || filename.startsWith('色彩构成_') || parentFolder === '建筑速写' || filename.startsWith('建筑速写_')) {
     year = '2023';
+  } else if (filename.startsWith('设计基础_') || ['立体构成', '图案基础', '装饰画'].some(k => filename.includes(k))) {
+    year = '2023';
+  } else if (parentFolder === '手绘表现技法' || filename.startsWith('手绘表现_') || filename === '线条艺术.jpg' || parentFolder === '版式设计' || filename.startsWith('版式设计_')) {
+    year = '2024';
+  } else if (parentFolder === '高中时期部分作品' || filename.startsWith('高中作品_')) {
+    year = '2021';
   } else if (filename.includes('abstract_acrylic_waves') || filename.includes('digital_concept_art_city') || filename.includes('潮汐') || filename.includes('雨夜霓虹')) {
     year = '2025';
   } else {
-    year = '2024'; // Default college years
+    const yearMatch = filename.match(/202\d/);
+    if (yearMatch) {
+      year = yearMatch[0];
+    } else {
+      year = '2024';
+    }
   }
 
   // Parse details based on cleaned filenames
