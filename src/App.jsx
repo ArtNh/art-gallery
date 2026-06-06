@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { categories, artworks } from './data/artworks';
 
 function App() {
+  const [activeTab, setActiveTab] = useState('home'); // 'home' | 'gallery'
   const [selectedFilter, setSelectedFilter] = useState('all');
   const [activeArtwork, setActiveArtwork] = useState(null);
 
@@ -26,7 +27,7 @@ function App() {
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [activeArtwork]);
+  }, [activeArtwork, filteredArtworks]);
 
   const openLightbox = (artwork) => {
     setActiveArtwork(artwork);
@@ -45,9 +46,9 @@ function App() {
 
     let newIndex = currentIndex + direction;
     if (newIndex >= filteredArtworks.length) {
-      newIndex = 0; // Wrap to first
+      newIndex = 0;
     } else if (newIndex < 0) {
-      newIndex = filteredArtworks.length - 1; // Wrap to last
+      newIndex = filteredArtworks.length - 1;
     }
 
     setActiveArtwork(filteredArtworks[newIndex]);
@@ -57,75 +58,155 @@ function App() {
     <div className="app-container">
       {/* Header Section */}
       <header className="app-header">
-        <a href="/" className="logo-group">
+        <div className="logo-group" onClick={() => setActiveTab('home')} style={{ cursor: 'pointer' }}>
           <h1 className="logo-title">ARTNH</h1>
           <p className="logo-subtitle">Archive</p>
-        </a>
+        </div>
         <nav className="nav-links">
-          <a href="https://www.artnh.cn" className="nav-item">个人主页</a>
-          <a href="/" className="nav-item active">画廊</a>
-          <a href="https://github.com/ArtNh/art-gallery" target="_blank" rel="noopener noreferrer" className="nav-item">GitHub</a>
+          <button 
+            onClick={() => setActiveTab('home')} 
+            className={`nav-item ${activeTab === 'home' ? 'active' : ''}`}
+            style={{ background: 'none', border: 'none', cursor: 'pointer' }}
+          >
+            首页
+          </button>
+          <button 
+            onClick={() => setActiveTab('gallery')} 
+            className={`nav-item ${activeTab === 'gallery' ? 'active' : ''}`}
+            style={{ background: 'none', border: 'none', cursor: 'pointer' }}
+          >
+            作品画廊
+          </button>
         </nav>
       </header>
 
-      {/* Hero / Intro Section */}
-      <section className="hero-section">
-        <span className="hero-subtitle">Online Portfolio</span>
-        <h2 className="hero-title">大学四年艺术资产与数字绘画作品的线上档案馆</h2>
-        <p className="hero-desc">
-          这里记录了从大一的基础造型训练，到大三、大四的数字化视觉创作与空间表现设计。
-          在冷调与光影的交错中，探索艺术与空间设计的边界。
-        </p>
-      </section>
+      {/* Conditional Rendering based on activeTab */}
+      {activeTab === 'home' ? (
+        /* Home View */
+        <div className="home-view">
+          <section className="profile-hero">
+            <span className="profile-subtitle">Spatial Designer & Artist</span>
+            <h1 className="profile-name">崔金林 <span className="eng-name">/ CUI JIN-LIN</span></h1>
+            <div className="profile-divider"></div>
+            <p className="profile-desc">
+              毕业于陕西理工大学环境设计专业。致力于在空间设计与感性表现之间寻求平衡，
+              通过数字绘画、建筑表现、3D 渲染与传统手绘，探索空间与情绪的共鸣。
+            </p>
+          </section>
 
-      {/* Categories Filter Tabs */}
-      <nav className="filter-container" aria-label="作品分类">
-        {categories.map((category) => (
-          <button
-            key={category.key}
-            onClick={() => setSelectedFilter(category.key)}
-            className={`filter-btn ${selectedFilter === category.key ? 'active' : ''}`}
-          >
-            {category.label}
-          </button>
-        ))}
-      </nav>
+          {/* Specialties / Core Disciplines */}
+          <section className="specialties-section">
+            <h3 className="section-title">专业领域 / DISCIPLINES</h3>
+            <div className="specialties-grid">
+              <div className="specialty-card">
+                <div className="card-num">01</div>
+                <h4 className="card-title">空间设计 / Spatial Design</h4>
+                <p className="card-desc">探索人、自然与建筑的和谐尺度，注重动线规划与功能性，创造具有独特情绪和体验的室内与公共空间。</p>
+              </div>
+              <div className="specialty-card">
+                <div className="card-num">02</div>
+                <h4 className="card-title">环境艺术 / Environmental Art</h4>
+                <p className="card-desc">结合景观设计与人文精神，打造具有场所精神的室外空间与建筑外观表现，使环境与建筑自然融合。</p>
+              </div>
+              <div className="specialty-card">
+                <div className="card-num">03</div>
+                <h4 className="card-title">数字化表现 / Digital Rendering</h4>
+                <p className="card-desc">熟练运用数码手绘、3D 渲染及视觉设计，将设计概念转化为高清晰度、强光影氛围的视觉效果图。</p>
+              </div>
+            </div>
+          </section>
 
-      {/* Masonry Gallery Grid */}
-      <main className="gallery-wrapper">
-        <div className="gallery-grid">
-          {filteredArtworks.map((art) => (
-            <article
-              key={art.id}
-              className="gallery-item"
-              onClick={() => openLightbox(art)}
-            >
-              <div className="image-container">
-                <img
-                  src={art.image}
-                  alt={art.title}
-                  className="gallery-image"
-                  loading="lazy"
-                />
+          {/* Explore Gallery CTA */}
+          <section className="cta-section">
+            <button className="cta-button" onClick={() => setActiveTab('gallery')}>
+              探索作品画廊 Explore Gallery
+              <svg className="cta-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
+                <path d="M5 12h14M12 5l7 7-7 7" strokeLinecap="round" strokeLinejoin="round"/>
+              </svg>
+            </button>
+          </section>
+
+          {/* Contact Section */}
+          <section className="contact-section">
+            <h3 className="section-title">联系方式 / CONTACT</h3>
+            <div className="contact-grid">
+              <div className="contact-item">
+                <span className="contact-label">EMAIL</span>
+                <span className="contact-value">contact@artnh.cn</span>
               </div>
-              <div className="item-overlay">
-                <h3 className="item-title">{art.title}</h3>
-                <div className="item-meta">
-                  <span className="item-category">{art.category}</span>
-                  <span className="item-year">{art.year}</span>
-                </div>
+              <div className="contact-item">
+                <span className="contact-label">LOCATION</span>
+                <span className="contact-value">中国 · 陕西</span>
               </div>
-            </article>
-          ))}
+              <div className="contact-item">
+                <span className="contact-label">WEBSITE</span>
+                <span className="contact-value">art.artnh.cn</span>
+              </div>
+            </div>
+          </section>
         </div>
+      ) : (
+        /* Gallery View */
+        <div className="gallery-view">
+          {/* Gallery Header Info */}
+          <section className="hero-section">
+            <span className="hero-subtitle">Online Portfolio</span>
+            <h2 className="hero-title">大学四年艺术资产与数字绘画作品的线上档案馆</h2>
+            <p className="hero-desc">
+              这里展示了从造型基础到设计实践的精选作品。使用分类标签或点击作品卡片可浏览大图和设计阐述。
+            </p>
+          </section>
 
-        {/* Empty State */}
-        {filteredArtworks.length === 0 && (
-          <div style={{ textAlign: 'center', padding: '3rem', color: 'var(--fg-secondary)' }}>
-            没有找到该分类下的作品。
-          </div>
-        )}
-      </main>
+          {/* Categories Filter Tabs */}
+          <nav className="filter-container" aria-label="作品分类">
+            {categories.map((category) => (
+              <button
+                key={category.key}
+                onClick={() => setSelectedFilter(category.key)}
+                className={`filter-btn ${selectedFilter === category.key ? 'active' : ''}`}
+              >
+                {category.label}
+              </button>
+            ))}
+          </nav>
+
+          {/* Masonry Gallery Grid */}
+          <main className="gallery-wrapper">
+            <div className="gallery-grid">
+              {filteredArtworks.map((art) => (
+                <article
+                  key={art.id}
+                  className="gallery-item"
+                  onClick={() => openLightbox(art)}
+                >
+                  <div className="image-container">
+                    <img
+                      src={art.image}
+                      alt={art.title}
+                      className="gallery-image"
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="item-overlay">
+                    <h3 className="item-title">{art.title}</h3>
+                    <div className="item-meta">
+                      <span className="item-category">{art.category}</span>
+                      <span className="item-year">{art.year}</span>
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+
+            {/* Empty State */}
+            {filteredArtworks.length === 0 && (
+              <div style={{ textAlign: 'center', padding: '3rem', color: 'var(--fg-secondary)' }}>
+                没有找到该分类下的作品。
+              </div>
+            )}
+          </main>
+        </div>
+      )}
 
       {/* Footer Section */}
       <footer className="app-footer">
@@ -133,15 +214,26 @@ function App() {
           © {new Date().getFullYear()} ARTNH.CN. 保留所有权利.
         </div>
         <div className="footer-right">
-          <a href="https://www.artnh.cn" className="footer-link">关于我</a>
-          <a href="https://github.com/ArtNh" target="_blank" rel="noopener noreferrer" className="footer-link">GitHub</a>
+          <button 
+            onClick={() => setActiveTab('home')} 
+            className="footer-link-btn"
+            style={{ background: 'none', border: 'none', color: 'inherit', font: 'inherit', cursor: 'pointer' }}
+          >
+            关于我
+          </button>
+          <button 
+            onClick={() => setActiveTab('gallery')} 
+            className="footer-link-btn"
+            style={{ background: 'none', border: 'none', color: 'inherit', font: 'inherit', cursor: 'pointer', marginLeft: '1.5rem' }}
+          >
+            画廊
+          </button>
         </div>
       </footer>
 
-      {/* Lightbox / Modal Modal */}
+      {/* Lightbox / Modal */}
       {activeArtwork && (
         <div className="lightbox-overlay" onClick={closeLightbox}>
-          {/* Prevent clicks on container from closing the modal */}
           <div className="lightbox-container" onClick={(e) => e.stopPropagation()}>
             
             {/* Close Button */}
