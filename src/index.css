@@ -945,9 +945,7 @@ body {
   stroke-dashoffset: 800;
   animation: drawLine 10s linear infinite;
 }
-@keyframes drawLine {
-  to {stroke-dashoffset: 0;}
-}
+@keyframes drawLine { to {stroke-dashoffset: 0;} }
 
 /* Utilities */
 .visually-hidden {
