@@ -194,10 +194,10 @@ export const artworks = [
   },
   {
     "id": "16",
-    "title": "乡村景观手绘速写 09",
+    "title": "建筑速写 · 09",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_09.jpg",
+    "image": "/assets/建筑速写/建筑速写_09.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -205,10 +205,10 @@ export const artworks = [
   },
   {
     "id": "17",
-    "title": "乡村景观手绘速写 10",
+    "title": "建筑速写 · 10",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_10.jpg",
+    "image": "/assets/建筑速写/建筑速写_10.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -216,10 +216,10 @@ export const artworks = [
   },
   {
     "id": "18",
-    "title": "乡村景观手绘速写 11",
+    "title": "建筑速写 · 11",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_11.jpg",
+    "image": "/assets/建筑速写/建筑速写_11.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -227,10 +227,10 @@ export const artworks = [
   },
   {
     "id": "19",
-    "title": "乡村景观手绘速写 12",
+    "title": "建筑速写 · 12",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_12.jpg",
+    "image": "/assets/建筑速写/建筑速写_12.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -238,10 +238,10 @@ export const artworks = [
   },
   {
     "id": "20",
-    "title": "乡村景观手绘速写 13",
+    "title": "建筑速写 · 13",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_13.jpg",
+    "image": "/assets/建筑速写/建筑速写_13.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -249,10 +249,10 @@ export const artworks = [
   },
   {
     "id": "21",
-    "title": "乡村景观手绘速写 14",
+    "title": "建筑速写 · 14",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_14.jpg",
+    "image": "/assets/建筑速写/建筑速写_14.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -260,10 +260,10 @@ export const artworks = [
   },
   {
     "id": "22",
-    "title": "乡村景观手绘速写 15",
+    "title": "建筑速写 · 15",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_15.jpg",
+    "image": "/assets/建筑速写/建筑速写_15.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -271,10 +271,10 @@ export const artworks = [
   },
   {
     "id": "23",
-    "title": "乡村景观手绘速写 16",
+    "title": "建筑速写 · 16",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_16.jpg",
+    "image": "/assets/建筑速写/建筑速写_16.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -282,10 +282,10 @@ export const artworks = [
   },
   {
     "id": "24",
-    "title": "乡村景观手绘速写 17",
+    "title": "建筑速写 · 17",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_17.jpg",
+    "image": "/assets/建筑速写/建筑速写_17.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -293,10 +293,10 @@ export const artworks = [
   },
   {
     "id": "25",
-    "title": "乡村景观手绘速写 18",
+    "title": "建筑速写 · 18",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_18.jpg",
+    "image": "/assets/建筑速写/建筑速写_18.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -304,10 +304,10 @@ export const artworks = [
   },
   {
     "id": "26",
-    "title": "乡村景观手绘速写 19",
+    "title": "建筑速写 · 19",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_19.jpg",
+    "image": "/assets/建筑速写/建筑速写_19.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -315,10 +315,10 @@ export const artworks = [
   },
   {
     "id": "27",
-    "title": "乡村景观手绘速写 20",
+    "title": "建筑速写 · 20",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_20.jpg",
+    "image": "/assets/建筑速写/建筑速写_20.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -326,10 +326,10 @@ export const artworks = [
   },
   {
     "id": "28",
-    "title": "乡村景观手绘速写 21",
+    "title": "建筑速写 · 21",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_21.jpg",
+    "image": "/assets/建筑速写/建筑速写_21.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -337,10 +337,10 @@ export const artworks = [
   },
   {
     "id": "29",
-    "title": "乡村景观手绘速写 22",
+    "title": "建筑速写 · 22",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_22.jpg",
+    "image": "/assets/建筑速写/建筑速写_22.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -348,10 +348,10 @@ export const artworks = [
   },
   {
     "id": "30",
-    "title": "乡村景观手绘速写 23",
+    "title": "建筑速写 · 23",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_23.jpg",
+    "image": "/assets/建筑速写/建筑速写_23.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -359,10 +359,10 @@ export const artworks = [
   },
   {
     "id": "31",
-    "title": "乡村景观手绘速写 24",
+    "title": "建筑速写 · 24",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_24.jpg",
+    "image": "/assets/建筑速写/建筑速写_24.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -370,10 +370,10 @@ export const artworks = [
   },
   {
     "id": "32",
-    "title": "乡村景观手绘速写 25",
+    "title": "建筑速写 · 25",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_25.jpg",
+    "image": "/assets/建筑速写/建筑速写_25.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -381,10 +381,10 @@ export const artworks = [
   },
   {
     "id": "33",
-    "title": "乡村景观手绘速写 26",
+    "title": "建筑速写 · 26",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_26.jpg",
+    "image": "/assets/建筑速写/建筑速写_26.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -392,10 +392,10 @@ export const artworks = [
   },
   {
     "id": "34",
-    "title": "乡村景观手绘速写 27",
+    "title": "建筑速写 · 27",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_27.jpg",
+    "image": "/assets/建筑速写/建筑速写_27.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -403,10 +403,10 @@ export const artworks = [
   },
   {
     "id": "35",
-    "title": "乡村景观手绘速写 28",
+    "title": "建筑速写 · 28",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_28.jpg",
+    "image": "/assets/建筑速写/建筑速写_28.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -414,10 +414,10 @@ export const artworks = [
   },
   {
     "id": "36",
-    "title": "乡村景观手绘速写 29",
+    "title": "建筑速写 · 29",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_29.jpg",
+    "image": "/assets/建筑速写/建筑速写_29.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -425,10 +425,10 @@ export const artworks = [
   },
   {
     "id": "37",
-    "title": "乡村景观手绘速写 30",
+    "title": "建筑速写 · 30",
     "category": "空间与建筑表现",
     "categoryKey": "space-architecture",
-    "image": "/assets/建筑速写/建筑速写_乡村场景_30.jpg",
+    "image": "/assets/建筑速写/建筑速写_30.jpg",
     "year": "2024",
     "medium": "钢笔淡彩 / 秀丽笔速写",
     "dimensions": "A4",
@@ -960,21 +960,10 @@ export const artworks = [
     "year": "2024",
     "medium": "水粉、纸本重彩",
     "dimensions": "A3",
-    "description": "大二装饰画作业。超现实意象组合，使用重彩水粉绘制听音乐 of 青蛙，呈现独特的平面装饰美感。"
+    "description": "大二装饰画作业。超现实意象组合，使用重彩水粉绘制听音乐的青蛙，呈现独特的平面装饰美感。"
   },
   {
     "id": "86",
-    "title": "IMG_20211202_104219~2",
-    "category": "早期与高中作品",
-    "categoryKey": "high-school",
-    "image": "/assets/高中时期部分作品/IMG_20211202_104219~2.jpg",
-    "year": "2021",
-    "medium": "综合介质",
-    "dimensions": "A4",
-    "description": ""
-  },
-  {
-    "id": "87",
     "title": "高中画室造型基础 01",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -985,7 +974,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "88",
+    "id": "87",
     "title": "高中画室造型基础 02",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -996,7 +985,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "89",
+    "id": "88",
     "title": "高中画室造型基础 03",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -1007,7 +996,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "90",
+    "id": "89",
     "title": "高中画室造型基础 04",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -1018,7 +1007,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "91",
+    "id": "90",
     "title": "高中画室造型基础 05",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -1029,7 +1018,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "92",
+    "id": "91",
     "title": "高中画室造型基础 06",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -1040,7 +1029,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "93",
+    "id": "92",
     "title": "高中画室造型基础 07",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -1051,7 +1040,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "94",
+    "id": "93",
     "title": "高中画室造型基础 08",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -1062,7 +1051,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "95",
+    "id": "94",
     "title": "高中画室造型基础 09",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -1073,7 +1062,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "96",
+    "id": "95",
     "title": "高中画室造型基础 10",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -1084,7 +1073,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "97",
+    "id": "96",
     "title": "高中画室造型基础 11",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -1095,7 +1084,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "98",
+    "id": "97",
     "title": "高中画室造型基础 12",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -1106,7 +1095,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "99",
+    "id": "98",
     "title": "高中画室造型基础 13",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -1117,7 +1106,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "100",
+    "id": "99",
     "title": "高中画室造型基础 14",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -1128,7 +1117,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "101",
+    "id": "100",
     "title": "高中画室造型基础 15",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -1139,7 +1128,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "102",
+    "id": "101",
     "title": "高中画室造型基础 16",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -1150,7 +1139,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "103",
+    "id": "102",
     "title": "高中画室造型基础 17",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -1161,7 +1150,7 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "104",
+    "id": "103",
     "title": "高中画室造型基础 18",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
@@ -1172,11 +1161,22 @@ export const artworks = [
     "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
   },
   {
-    "id": "105",
+    "id": "104",
     "title": "高中画室造型基础 19",
     "category": "早期与高中作品",
     "categoryKey": "high-school",
     "image": "/assets/高中时期部分作品/高中作品_造型基础_19.jpg",
+    "year": "2021",
+    "medium": "素描纸、铅笔 / 炭笔",
+    "dimensions": "A3",
+    "description": "高中美术高考集训期间的优秀素描/色彩静物习作，打下坚实的结构与光影写生基本功。"
+  },
+  {
+    "id": "105",
+    "title": "高中画室造型基础 20",
+    "category": "早期与高中作品",
+    "categoryKey": "high-school",
+    "image": "/assets/高中时期部分作品/高中作品_造型基础_20.jpg",
     "year": "2021",
     "medium": "素描纸、铅笔 / 炭笔",
     "dimensions": "A3",

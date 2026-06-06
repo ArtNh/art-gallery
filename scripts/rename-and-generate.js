@@ -87,9 +87,12 @@ otherFiles.forEach(oldPath => {
   } else if (parentFolder === '建筑速写') {
     if (filename === '流水别墅.jpg') {
       newFilename = '建筑速写_流水别墅.jpg';
-    } else if (filename.startsWith('绘画-乡村场景_')) {
-      const num = filename.match(/\d+/)[0].padStart(2, '0');
-      newFilename = `建筑速写_乡村场景_${num}${ext}`;
+    } else if (filename.includes('乡村场景')) {
+      const match = filename.match(/\d+/);
+      if (match) {
+        const num = match[0].padStart(2, '0');
+        newFilename = `建筑速写_${num}${ext}`;
+      }
     }
   } else if (parentFolder === '手绘表现技法') {
     if (filename === '2.jpg') {
@@ -163,7 +166,6 @@ renameOperations.forEach(op => {
           try {
             fs.unlinkSync(op.oldPath);
           } catch (delError) {
-            // Log but don't fail, we successfully copied the file to its new name
             console.warn(`[Copy-Delete Fallback] Copied file but could not delete original: ${op.oldPath}. Error: ${delError.message}`);
           }
           successCount++;
@@ -258,7 +260,7 @@ finalFiles.forEach(filePath => {
     } else {
       const match = title.match(/\d+/);
       const num = match ? match[0] : '';
-      title = `乡村景观手绘速写 ${num}`;
+      title = `建筑速写 · ${num}`;
       medium = '钢笔淡彩 / 秀丽笔速写';
       dimensions = 'A4';
       description = '户外写生练习，用流畅的线条勾勒出传统乡村民居的错落结构与自然风貌。';
@@ -340,7 +342,7 @@ finalFiles.forEach(filePath => {
     title = '重彩装饰画 · 青蛙与留声机';
     medium = '水粉、纸本重彩';
     dimensions = 'A3';
-    description = '大二装饰画作业。超现实意象组合，使用重彩水粉绘制听音乐 of 青蛙，呈现独特的平面装饰美感。';
+    description = '大二装饰画作业。超现实意象组合，使用重彩水粉绘制听音乐的青蛙，呈现独特的平面装饰美感。';
   }
 
   // Pre-configured generated assets mapping
@@ -376,8 +378,6 @@ finalFiles.forEach(filePath => {
     description = '毕业创作实验性作品。一幅半抽象的丙烯混合介质画，使用塑形膏堆砌出厚重的肌理。';
   }
 
-  // Remove potential double mapping errors or non-standard paths from showing up in public URL
-  // Just filter standard images that we successfully renamed or have.
   artworks.push({
     id: String(idCounter++),
     title,
