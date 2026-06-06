@@ -19,3 +19,5 @@ npm run dev
 
 # 部署上线
 git push origin main (Vercel 自动捕获构建)
+---
+© 2026 artnh.cn. All rights reserved.
